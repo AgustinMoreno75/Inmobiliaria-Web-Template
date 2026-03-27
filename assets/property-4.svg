@@ -1,0 +1,9 @@
+<svg width="800" height="560" viewBox="0 0 800 560" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="560" rx="28" fill="#EFF5EF"/>
+  <rect y="390" width="800" height="170" fill="#D9E8D6"/>
+  <path d="M160 360C220 280 298 260 380 270C457 279 528 250 640 170V390H160V360Z" fill="#C2D8B3"/>
+  <path d="M145 375C232 314 309 291 392 305C464 317 552 286 655 235V390H145V375Z" fill="#ADC897"/>
+  <rect x="75" y="404" width="650" height="16" rx="8" fill="#C9A74D"/>
+  <text x="60" y="120" fill="#0F172A" font-family="Arial" font-size="44" font-weight="700">Terreno con vista abierta</text>
+  <text x="60" y="170" fill="#64748B" font-family="Arial" font-size="24">Ideal para proyecto residencial de alta gama</text>
+</svg>

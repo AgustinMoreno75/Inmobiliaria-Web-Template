@@ -1,0 +1,11 @@
+<svg width="800" height="560" viewBox="0 0 800 560" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="560" rx="28" fill="#EEF0F7"/>
+  <rect y="380" width="800" height="180" fill="#D8DFF0"/>
+  <rect x="190" y="120" width="430" height="260" rx="22" fill="#F8FAFC"/>
+  <rect x="220" y="150" width="170" height="95" rx="12" fill="#D7E1EA"/>
+  <rect x="414" y="150" width="176" height="95" rx="12" fill="#D7E1EA"/>
+  <rect x="260" y="272" width="290" height="78" rx="12" fill="#D7E1EA"/>
+  <rect x="320" y="272" width="70" height="108" rx="10" fill="#C9A74D"/>
+  <path d="M175 120L395 35H415L635 120H175Z" fill="#C9A74D" fill-opacity="0.92"/>
+  <text x="60" y="510" fill="#0F172A" font-family="Arial" font-size="32" font-weight="700">PH renovado con patio</text>
+</svg>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalle de propiedad | AM Propiedades</title>
+    <meta name="description" content="Conocé el detalle completo de una propiedad en Bahía Blanca y zona: galería, ficha técnica, ubicación, amenities y contacto comercial.">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#0f172a">
+    <link rel="canonical" href="https://www.ampropiedades.com/propiedad.html">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="es_AR">
+    <meta property="og:site_name" content="AM Propiedades">
+    <meta property="og:title" content="Detalle de Propiedad | AM Propiedades">
+    <meta property="og:description" content="Ficha técnica, galería, mapa y contacto comercial de esta propiedad en Bahía Blanca y el sur bonaerense.">
+    <meta property="og:url" content="https://www.ampropiedades.com/propiedad.html">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1800&q=80">
+    <link rel="icon" href="assets/AMPropiedades.png" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="frontend/css/main.css">
+</head>
+<body>
+    <header class="navbar scrolled" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-am">AM</span>
+                <span class="logo-name">Propiedades</span>
+            </a>
+            <nav class="nav-menu" id="navMenu" aria-label="Menú principal">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Inicio</a></li>
+                    <li><a href="propiedades.html" class="nav-link active">Propiedades</a></li>
+                    <li><a href="index.html#zonas-home" class="nav-link">Zonas</a></li>
+                    <li><a href="index.html#servicios-home" class="nav-link">Servicios</a></li>
+                    <li><a href="index.html#nosotros-home" class="nav-link">Nosotros</a></li>
+                    <li><a href="index.html#contacto-home" class="nav-link">Contacto</a></li>
+                </ul>
+                <a href="index.html#listar" class="btn-nav-cta">Listar Propiedad</a>
+            </nav>
+            <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero page-hero-detail">
+            <div class="page-hero-overlay"></div>
+            <div class="section-shell page-hero-content detail-hero-copy">
+                <p class="section-kicker">Ficha de propiedad</p>
+                <h1 class="page-title" id="detailPageTitle">Detalle completo del inmueble</h1>
+                <p class="page-text" id="detailPageIntro">Visualizá imágenes, características, ubicación estratégica y datos clave de la operación.</p>
+            </div>
+        </section>
+
+        <section class="section property-detail-section">
+            <div class="section-shell">
+                <div class="detail-grid" id="propertyDetail"></div>
+                <div class="empty-state" id="propertyNotFound" hidden>
+                    <h3>No pudimos encontrar esa propiedad</h3>
+                    <p>Es posible que el enlace ya no esté activo o que el inmueble haya sido actualizado.</p>
+                    <a href="propiedades.html" class="btn-primary" id="detailBackLink">Volver al listado</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="section-shell footer-layout">
+            <div>
+                <a href="index.html" class="nav-logo footer-logo">
+                    <span class="logo-am">AM</span>
+                    <span class="logo-name">Propiedades</span>
+                </a>
+                <p class="footer-copy">AM Propiedades brinda acompañamiento comercial y documental para operaciones inmobiliarias con foco en claridad y cierre.</p>
+            </div>
+            <nav class="footer-nav" aria-label="Enlaces del pie de página">
+                <a href="index.html">Inicio</a>
+                <a href="propiedades.html">Propiedades</a>
+                <a href="index.html#zonas-home">Zonas</a>
+                <a href="index.html#contacto-home">Contacto</a>
+            </nav>
+        </div>
+    </footer>
+
+    <a class="whatsapp-float" id="whatsappFloat" href="index.html#contacto-home" aria-label="Ir a contacto">
+        <i class="fab fa-whatsapp" aria-hidden="true"></i>
+    </a>
+
+    <div class="mobile-sticky-cta" aria-label="Acciones rápidas en mobile">
+        <a class="mobile-cta-btn mobile-cta-whatsapp" id="mobileWhatsappCta" href="index.html#contacto-home">
+            <i class="fab fa-whatsapp" aria-hidden="true"></i>
+            Hablar por WhatsApp
+        </a>
+        <a class="mobile-cta-btn mobile-cta-visit" href="index.html#contacto-home">
+            <i class="fas fa-calendar-check" aria-hidden="true"></i>
+            Agendar visita
+        </a>
+    </div>
+
+    <script src="frontend/js/data.js" defer></script>
+    <script src="frontend/js/main.js" defer></script>
+</body>
+</html>

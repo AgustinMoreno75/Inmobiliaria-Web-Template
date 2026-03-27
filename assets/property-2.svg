@@ -1,0 +1,13 @@
+<svg width="800" height="560" viewBox="0 0 800 560" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="560" rx="28" fill="#EEF3F7"/>
+  <rect y="390" width="800" height="170" fill="#D8E3DA"/>
+  <rect x="170" y="170" width="460" height="220" rx="18" fill="#FDFDFD"/>
+  <path d="M145 170L395 60H410L655 170H145Z" fill="#A57B3E"/>
+  <rect x="372" y="255" width="56" height="135" rx="9" fill="#C9A74D"/>
+  <rect x="220" y="225" width="86" height="72" rx="10" fill="#D8E1E8"/>
+  <rect x="322" y="225" width="86" height="72" rx="10" fill="#D8E1E8"/>
+  <rect x="494" y="225" width="86" height="72" rx="10" fill="#D8E1E8"/>
+  <rect x="220" y="314" width="145" height="54" rx="10" fill="#D8E1E8"/>
+  <circle cx="692" cy="108" r="44" fill="#FFF4D2"/>
+  <text x="60" y="510" fill="#0F172A" font-family="Arial" font-size="32" font-weight="700">Casa familiar con jardin</text>
+</svg>

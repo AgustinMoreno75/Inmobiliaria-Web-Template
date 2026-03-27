@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 | AM Propiedades</title>
+    <meta name="description" content="La pagina que buscas no esta disponible. Volve al inicio o explora propiedades activas en AM Propiedades.">
+    <meta name="robots" content="noindex, follow">
+    <meta name="theme-color" content="#0f172a">
+    <link rel="icon" href="assets/AMPropiedades.png" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="frontend/css/main.css">
+    <style>
+        .error-404-wrap {
+            min-height: calc(100vh - 84px);
+            display: grid;
+            align-items: center;
+            padding: 7.5rem 1.25rem 5rem;
+            background:
+                radial-gradient(circle at 10% 10%, rgba(213, 186, 136, 0.20), transparent 45%),
+                radial-gradient(circle at 90% 15%, rgba(148, 163, 184, 0.18), transparent 40%),
+                linear-gradient(180deg, #f8fafc 0%, #eef2f7 100%);
+        }
+
+        .error-404-card {
+            max-width: 860px;
+            margin: 0 auto;
+            background: #ffffff;
+            border: 1px solid rgba(15, 23, 42, 0.08);
+            border-radius: 26px;
+            box-shadow: 0 24px 70px rgba(15, 23, 42, 0.14);
+            padding: 2.2rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .error-404-card::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(120deg, rgba(15, 23, 42, 0.04), rgba(213, 186, 136, 0.10));
+            pointer-events: none;
+        }
+
+        .error-code {
+            position: relative;
+            font-family: "Playfair Display", serif;
+            font-size: clamp(3rem, 8vw, 6.2rem);
+            line-height: 1;
+            margin: 0;
+            color: #0f172a;
+            letter-spacing: 0.04em;
+        }
+
+        .error-title {
+            position: relative;
+            margin-top: 0.75rem;
+            margin-bottom: 0.75rem;
+            font-size: clamp(1.6rem, 3vw, 2.35rem);
+            color: #0f172a;
+        }
+
+        .error-text {
+            position: relative;
+            color: #334155;
+            max-width: 64ch;
+            margin: 0 auto 1.4rem;
+        }
+
+        .error-links {
+            position: relative;
+            display: flex;
+            gap: 0.8rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 1rem;
+        }
+
+        .error-signal {
+            position: relative;
+            display: inline-flex;
+            gap: 0.45rem;
+            align-items: center;
+            font-size: 0.9rem;
+            color: #475569;
+            background: rgba(15, 23, 42, 0.04);
+            border-radius: 999px;
+            padding: 0.5rem 0.85rem;
+        }
+
+        @media (max-width: 640px) {
+            .error-404-card {
+                border-radius: 18px;
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="navbar scrolled" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo" aria-label="Volver al inicio">
+                <span class="logo-am">AM</span>
+                <span class="logo-name">Propiedades</span>
+            </a>
+            <nav class="nav-menu" aria-label="Navegacion principal">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Inicio</a></li>
+                    <li><a href="propiedades.html" class="nav-link">Propiedades</a></li>
+                    <li><a href="index.html#zonas-home" class="nav-link">Zonas</a></li>
+                    <li><a href="index.html#contacto-home" class="nav-link">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="error-404-wrap" aria-labelledby="error-title">
+        <section class="error-404-card">
+            <p class="section-kicker">Error de navegacion</p>
+            <p class="error-code">404</p>
+            <h1 class="error-title" id="error-title">Esta propiedad no esta en este listado</h1>
+            <p class="error-text">El enlace puede haber cambiado o la pagina ya no existe. Volve al inicio, revisa el catalogo actualizado o escribinos para ayudarte a encontrar una opcion similar.</p>
+
+            <div class="error-links">
+                <a href="index.html" class="btn-primary">Ir al inicio</a>
+                <a href="propiedades.html" class="btn-outline">Ver propiedades</a>
+            </div>
+
+            <p class="error-signal">
+                <i class="fas fa-shield-halved" aria-hidden="true"></i>
+                Navegacion segura y feed actualizado por AM Propiedades
+            </p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="section-shell footer-layout">
+            <div>
+                <a href="index.html" class="nav-logo footer-logo">
+                    <span class="logo-am">AM</span>
+                    <span class="logo-name">Propiedades</span>
+                </a>
+                <p class="footer-copy">Inmobiliaria especializada en compra, venta y alquiler con foco local en Bahia Blanca y zona.</p>
+            </div>
+            <nav class="footer-nav" aria-label="Enlaces del pie de pagina">
+                <a href="index.html">Inicio</a>
+                <a href="propiedades.html">Propiedades</a>
+                <a href="index.html#zonas-home">Zonas</a>
+                <a href="index.html#contacto-home">Contacto</a>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Propiedades en Bahía Blanca y zona | AM Propiedades</title>
+    <meta name="description" content="Explorá casas, departamentos, PH, lotes y locales en Bahía Blanca, Monte Hermoso y zona con filtros reales por ubicación, precio y superficie.">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#0f172a">
+    <link rel="canonical" href="https://www.ampropiedades.com/propiedades.html">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_AR">
+    <meta property="og:site_name" content="AM Propiedades">
+    <meta property="og:title" content="Propiedades en Bahía Blanca y zona | AM Propiedades">
+    <meta property="og:description" content="Buscá propiedades en Bahía Blanca, Monte Hermoso y el sur bonaerense con filtros reales y resultados actualizados.">
+    <meta property="og:url" content="https://www.ampropiedades.com/propiedades.html">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1800&q=80">
+    <link rel="icon" href="assets/AMPropiedades.png" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="frontend/css/main.css">
+</head>
+<body>
+    <header class="navbar scrolled" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-am">AM</span>
+                <span class="logo-name">Propiedades</span>
+            </a>
+            <nav class="nav-menu" id="navMenu" aria-label="Menú principal">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Inicio</a></li>
+                    <li><a href="propiedades.html" class="nav-link active">Propiedades</a></li>
+                    <li><a href="index.html#zonas-home" class="nav-link">Zonas</a></li>
+                    <li><a href="index.html#servicios-home" class="nav-link">Servicios</a></li>
+                    <li><a href="index.html#nosotros-home" class="nav-link">Nosotros</a></li>
+                    <li><a href="index.html#contacto-home" class="nav-link">Contacto</a></li>
+                </ul>
+                <a href="index.html#listar" class="btn-nav-cta">Listar Propiedad</a>
+            </nav>
+            <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero page-hero-listings">
+            <div class="page-hero-overlay"></div>
+            <div class="section-shell page-hero-content">
+                <p class="section-kicker">Catálogo inmobiliario</p>
+                <h1 class="page-title">Propiedades en Bahía Blanca y zona</h1>
+                <p class="page-text">Filtrá por operación, barrio o localidad para ver opciones reales en Bahía Blanca, Monte Hermoso y el sur bonaerense.</p>
+            </div>
+        </section>
+
+        <section class="section listings-section">
+            <div class="section-shell listings-layout">
+                <aside class="filters-panel">
+                    <div class="filters-header">
+                        <p class="section-kicker">Filtros</p>
+                        <h2 class="filters-title">Ajustá la búsqueda</h2>
+                    </div>
+                    <form class="filters-form" id="propertiesFilterForm">
+                        <div class="form-field form-field-full">
+                            <label for="filterOperacion">Operación</label>
+                            <select id="filterOperacion" name="operacion">
+                                <option value="">Todas</option>
+                                <option value="comprar">Comprar</option>
+                                <option value="alquilar">Alquilar</option>
+                            </select>
+                        </div>
+                        <div class="form-field form-field-full">
+                            <label for="filterUbicacion">Ubicación</label>
+                            <input id="filterUbicacion" name="ubicacion" type="text" placeholder="Bahía Blanca, Palihue, Monte Hermoso...">
+                        </div>
+                        <div class="form-field form-field-full">
+                            <label for="filterTipo">Tipo de propiedad</label>
+                            <select id="filterTipo" name="tipo">
+                                <option value="">Todos</option>
+                                <option value="casa">Casa</option>
+                                <option value="departamento">Departamento</option>
+                                <option value="ph">PH</option>
+                                <option value="duplex">Dúplex</option>
+                                <option value="oficina">Oficina</option>
+                                <option value="consultorio">Consultorio</option>
+                                <option value="local">Local comercial</option>
+                                <option value="galpon">Galpón</option>
+                                <option value="cochera">Cochera</option>
+                                <option value="terreno">Terreno</option>
+                                <option value="casaquinta">Casa quinta</option>
+                                <option value="campo">Campo / chacra</option>
+                            </select>
+                        </div>
+                        <div class="form-field">
+                            <label for="filterPrecio">Precio máximo</label>
+                            <select id="filterPrecio" name="precio">
+                                <option value="">Sin límite</option>
+                                <option value="50000">Hasta USD 50.000</option>
+                                <option value="100000">Hasta USD 100.000</option>
+                                <option value="200000">Hasta USD 200.000</option>
+                                <option value="500000">Hasta USD 500.000</option>
+                                <option value="5000">Hasta USD 5.000/mes</option>
+                            </select>
+                        </div>
+                        <div class="form-field">
+                            <label for="filterBeds">Dormitorios mínimos</label>
+                            <select id="filterBeds" name="dormitorios">
+                                <option value="">Cualquiera</option>
+                                <option value="1">1+</option>
+                                <option value="2">2+</option>
+                                <option value="3">3+</option>
+                                <option value="4">4+</option>
+                            </select>
+                        </div>
+                        <div class="form-field">
+                            <label for="filterBaths">Baños mínimos</label>
+                            <select id="filterBaths" name="banos">
+                                <option value="">Cualquiera</option>
+                                <option value="1">1+</option>
+                                <option value="2">2+</option>
+                                <option value="3">3+</option>
+                            </select>
+                        </div>
+                        <div class="form-field">
+                            <label for="filterArea">Superficie mínima</label>
+                            <select id="filterArea" name="superficie">
+                                <option value="">Cualquiera</option>
+                                <option value="80">80 m2</option>
+                                <option value="120">120 m2</option>
+                                <option value="180">180 m2</option>
+                                <option value="250">250 m2</option>
+                            </select>
+                        </div>
+                        <div class="filters-actions">
+                            <button type="submit" class="btn-primary">Aplicar filtros</button>
+                            <button type="reset" class="btn-outline" id="filtersReset">Limpiar</button>
+                        </div>
+                    </form>
+                </aside>
+
+                <div class="listings-results">
+                    <div class="results-toolbar">
+                        <div>
+                            <p class="section-kicker">Resultados</p>
+                            <h2 class="filters-title" id="resultsTitle">Propiedades disponibles</h2>
+                        </div>
+                        <div class="results-meta">
+                            <p class="results-count" id="resultsCount">0 propiedades</p>
+                            <div class="form-field results-sort-wrap">
+                                <label for="resultsSort">Ordenar por</label>
+                                <select id="resultsSort" name="sort">
+                                    <option value="recientes">Más recientes</option>
+                                    <option value="precio-asc">Precio: menor a mayor</option>
+                                    <option value="precio-desc">Precio: mayor a menor</option>
+                                    <option value="superficie-desc">Superficie: mayor a menor</option>
+                                    <option value="superficie-asc">Superficie: menor a mayor</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="listing-assurance"><i class="fas fa-circle-check" aria-hidden="true"></i> Publicaciones verificadas y actualizadas por el equipo de AM Propiedades.</p>
+                    <p class="listing-updated" id="listingUpdatedAt">Última actualización del feed: --</p>
+                    <div class="property-grid listing-grid" id="propertiesResults" aria-live="polite"></div>
+                    <div class="empty-state" id="propertiesEmpty" hidden>
+                        <h3>No encontramos propiedades con esos filtros</h3>
+                        <p>Probá ampliar el rango de precio o flexibilizar ubicación y tipo de inmueble.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section zones-section zones-section-light" aria-labelledby="local-seo-title">
+            <div class="section-shell">
+                <div class="section-heading reveal-block">
+                    <div>
+                        <p class="section-kicker">SEO local</p>
+                        <h2 id="local-seo-title" class="section-title">Landings por zona para búsquedas geolocalizadas</h2>
+                    </div>
+                    <p class="section-text">Entrá directo a páginas con contenido específico para cada área y avisos relacionados.</p>
+                </div>
+                <div class="zones-grid" id="zonesListingLinks"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="section-shell footer-layout">
+            <div>
+                <a href="index.html" class="nav-logo footer-logo">
+                    <span class="logo-am">AM</span>
+                    <span class="logo-name">Propiedades</span>
+                </a>
+                <p class="footer-copy">AM Propiedades conecta oportunidades residenciales, corporativas y de inversión con una curaduría comercial clara.</p>
+            </div>
+            <nav class="footer-nav" aria-label="Enlaces del pie de página">
+                <a href="index.html">Inicio</a>
+                <a href="propiedades.html">Propiedades</a>
+                <a href="index.html#zonas-home">Zonas</a>
+                <a href="propiedad.html?id=1">Detalle</a>
+                <a href="index.html#contacto-home">Contacto</a>
+            </nav>
+        </div>
+    </footer>
+
+    <a class="whatsapp-float" id="whatsappFloat" href="index.html#contacto-home" aria-label="Ir a contacto">
+        <i class="fab fa-whatsapp" aria-hidden="true"></i>
+    </a>
+
+    <div class="mobile-sticky-cta" aria-label="Acciones rápidas en mobile">
+        <a class="mobile-cta-btn mobile-cta-whatsapp" id="mobileWhatsappCta" href="index.html#contacto-home">
+            <i class="fab fa-whatsapp" aria-hidden="true"></i>
+            Hablar por WhatsApp
+        </a>
+        <a class="mobile-cta-btn mobile-cta-visit" href="index.html#contacto-home">
+            <i class="fas fa-calendar-check" aria-hidden="true"></i>
+            Agendar visita
+        </a>
+    </div>
+
+    <script src="frontend/js/data.js" defer></script>
+    <script src="frontend/js/main.js" defer></script>
+</body>
+</html>
